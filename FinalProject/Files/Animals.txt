@@ -1,0 +1,82 @@
+[
+  {
+    "type": "Horse",
+    "Color": "Black",
+    "Breed": "Mustang",
+    "AnimalType": 1,
+    "Name": "Shadow",
+    "BirthYear": 2015
+  },
+  {
+    "type": "Horse",
+    "Color": "Grey",
+    "Breed": "Warlander",
+    "AnimalType": 1,
+    "Name": "Witcher",
+    "BirthYear": 2010
+  },
+  {
+    "type": "Horse",
+    "Color": "White",
+    "Breed": "Marwari",
+    "AnimalType": 1,
+    "Name": "Hood",
+    "BirthYear": 2013
+  },
+  {
+    "type": "Horse",
+    "Color": "White",
+    "Breed": "Azteca",
+    "AnimalType": 1,
+    "Name": "Thunder",
+    "BirthYear": 2020
+  },
+  {
+    "type": "Horse",
+    "Color": "White",
+    "Breed": "Coldblood",
+    "AnimalType": 1,
+    "Name": "Ghost",
+    "BirthYear": 2007
+  },
+  {
+    "type": "Donkey",
+    "Height": 1.49,
+    "Species": "Burro",
+    "AnimalType": 2,
+    "Name": "Donkey (from Shrek)",
+    "BirthYear": 2008
+  },
+  {
+    "type": "Donkey",
+    "Height": 1.43,
+    "Species": "Green",
+    "AnimalType": 2,
+    "Name": "Drogon",
+    "BirthYear": 2011
+  },
+  {
+    "type": "Donkey",
+    "Height": 1.45,
+    "Species": "Catalana",
+    "AnimalType": 2,
+    "Name": "Crow",
+    "BirthYear": 2014
+  },
+  {
+    "type": "Donkey",
+    "Height": 1.55,
+    "Species": "Comune",
+    "AnimalType": 2,
+    "Name": "Connor",
+    "BirthYear": 2021
+  },
+  {
+    "type": "Donkey",
+    "Height": 1.59,
+    "Species": "Irish",
+    "AnimalType": 2,
+    "Name": "Venom",
+    "BirthYear": 2005
+  }
+]
